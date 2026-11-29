@@ -5,7 +5,7 @@ An event-driven backend service that synchronizes WooCommerce store events into 
 ## 1. Scope & Architecture
 * **Real-Time Ingestion (`POST /api/webhooks/order-updated`):** Listens for WooCommerce `order.updated` webhooks, validates payload authenticity via HMAC-SHA256 (`x-wc-webhook-signature`), and handles WooCommerce verification pings.
 * **Unified Customer & Order Store (MongoDB + Mongoose):** Idempotently upserts `Customer` and `Order` documents, recalculating lifetime spend and order counts via MongoDB aggregation pipelines.
-* **Agentic AI Intelligence (`src/services/aiAgent.js`):** Uses deterministic rules for tier classification (`Standard`, `Loyal`, `VIP`) paired with `gemini-2.5-flash` structured JSON outputs to generate personalized customer status updates and strategic next-best-action insights for store owners.
+* **Agentic AI Intelligence (`src/services/aiAgent.js`):** Uses deterministic rules for tier classification (`Standard`, `Loyal`, `VIP`) paired with `gemini-3.8-flash / gemini-3.5-flash` structured JSON outputs to generate personalized customer status updates and strategic next-best-action insights for store owners.
 * **CRM Analytics & Profile API (`src/routes/crm.js`):** Exposes REST endpoints for 360° customer views and store-wide revenue metrics.
 
 ## 2. Key Design Decisions & Assumptions
