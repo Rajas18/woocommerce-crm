@@ -1,4 +1,3 @@
-// scripts/simulateWebhook.js
 import "dotenv/config";
 import crypto from "crypto";
 
