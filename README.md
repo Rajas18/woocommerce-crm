@@ -41,7 +41,3 @@ An event-driven backend service that synchronizes WooCommerce store events into 
 * `GET /api/crm/analytics` — Store revenue summary, tier breakdown, and recent orders.
 * `GET /api/crm/customers?tier=VIP` — Filterable list of unified customer profiles.
 * `GET /api/crm/customers/:email` — Complete 360° customer profile, order history, and AI interaction log.
-
-## 5. Demo & Presentation
-* **Project Presentation Slides:** [View Presentation](https://drive.google.com/file/d/1VH8NbiQ7xFAu3kNMAr6XocUZEevBmJMt/view?usp=sharing)
-* **2-Minute Live Demo & Walkthrough Video:** [Watch Demo Video](https://drive.google.com/file/d/1Mm4mRV87vNWmJqmvFV5STMkUr9uU5Xn_/view?usp=sharing)
